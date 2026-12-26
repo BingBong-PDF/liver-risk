@@ -25,11 +25,12 @@ Raw data files are not included in this repo. To run the notebooks:
 
 ## Sample
 
-| Step | Rows | Reason for drop |
-|---|---|---|
-| Demographics | 15,560 | |
-| Examined (body measures) | 14,300 | 1,260 interviewed only |
-| Liver record | 10,409 | Liver exam only for ages 12+ |
-| Status code 1 | 9,023 | Complete exam |
-| Aged 20+ | 7,396 | Under 20 excluded |
-| All FIB-4 inputs present | 6,879 | Missing AST, ALT or platelets |
+| Step | Participants | Dropped | Reason |
+|---|---|---|---|
+| Demographics | 15,560 | | |
+| Examined (body measures) | 14,300 | 1,260 | Interviewed only |
+| Liver record | 10,409 | 3,891 | Under 12, not eligible for the liver exam |
+| Complete liver scan | 9,023 | 1,386 | Scan not complete (`LUAXSTAT` 2 to 4) |
+| **Aged 20+ (analysis sample)** | **7,396** | 1,627 | Aged 12 to 19 |
+
+Of the analysis sample, 6,879 adults (93.0%) have all the inputs needed for FIB-4.
