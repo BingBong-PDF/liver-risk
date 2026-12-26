@@ -31,3 +31,5 @@ Raw data files are not included in this repo. To run the notebooks:
 | Examined (body measures) | 14,300 | 1,260 interviewed only |
 | Liver record | 10,409 | Liver exam only for ages 12+ |
 | Status code 1 | 9,023 | Complete exam |
+| Aged 20+ | 7,396 | Under 20 excluded |
+| All FIB-4 inputs present | 6,879 | Missing AST, ALT or platelets |
